@@ -7,10 +7,11 @@ An AI-powered web application that bridges communication gaps by translating bet
 ![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?logo=supabase&logoColor=white)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/3843c15f-0d96-408e-939e-64b2bede86e8/deploy-status)](https://app.netlify.com/projects/sign-language-translator-ai/deploys)
 
 ## Live Demo
 
-[View Live Project](https://sign-language-translator-ai.netlify.app)
+**[View Live Project](https://sign-language-translator-ai.netlify.app)**
 
 ## Features
 
